@@ -40,3 +40,4 @@ La versión desplegada de la experiencia está disponible en:
 https://dcg0.github.io/planeta/
 
 El repositorio conserva el código completo de la página, la textura `assets/planeta.png` y los archivos `planeta.png` y `qrplaneta.jpg` añadidos al repo.
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
